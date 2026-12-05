@@ -12,16 +12,16 @@ Idempotent Ansible playbook and compliance verification script that automates CI
 ## Quick Start
 1. Copy the example inventory and add your target host IP:
 
-    cp inventory.ini.example inventory.ini
+    `cp inventory.ini.example inventory.ini`
 
 2. Test connectivity:
 
-    ansible all -m ping
+    `ansible all -m ping`
 
 3. Run the hardening playbook:
 
-    ansible-playbook hardening.yml
+    `ansible-playbook hardening.yml`
 
 4. Verify idempotency (re-run and confirm `changed=0`) and validate live controls:
 
-    ./verify.sh
+    `./verify.sh`
